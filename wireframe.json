@@ -1,0 +1,128 @@
+{
+  "version": 4,
+  "app_title": "Free Fire Top-Up",
+  "nav": {
+    "placement": "none",
+    "items": []
+  },
+  "pages": [
+    {
+      "id": "page-a01667e6",
+      "name": "Diamond Store Top-Up",
+      "route": "/",
+      "item_ref": null,
+      "blocks": [
+        {
+          "id": "blk-442c05e8",
+          "type": "header",
+          "label": "Diamond Store Header",
+          "hint": "Sticky dark header with cyan diamond icon, DIAMOND STORE branding, FREE FIRE TOP-UP title, and Guest account pill.",
+          "x": 0,
+          "y": 8,
+          "w": 12,
+          "h": 2,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-a10e741a",
+          "type": "hero",
+          "label": "First Top-Up Bonus",
+          "hint": "Limited offer banner promoting FIRST TOP-UP BONUS +100%, double diamonds on the first purchase, and countdown Ends in 04h 12m; decorative diamond graphic on the right.",
+          "x": 2,
+          "y": 2,
+          "w": 10,
+          "h": 4,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-99497259",
+          "type": "form",
+          "label": "Player Account",
+          "hint": "PLAYER ACCOUNT card with Player UID input placeholder 'e.g. 1234567890', helper text explaining where to find the UID, and Awaiting UID / Enter your Player UID status with PENDING badge.",
+          "x": 1,
+          "y": 10,
+          "w": 10,
+          "h": 4,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-9fb9b15c",
+          "type": "section",
+          "label": "Diamond Pack Heading",
+          "hint": "Section heading SELECT DIAMOND PACK with grid icon and 8 packs count.",
+          "x": 1,
+          "y": 14,
+          "w": 10,
+          "h": 1,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-8aebc7b7",
+          "type": "card_grid",
+          "label": "Diamond Packs",
+          "hint": "Two-column grid of eight selectable diamond packs: 25 ₹20 +5 bonus, 50 ₹40 +10 bonus, 115 ₹80 +25 bonus HOT, 240 ₹160 +50 bonus, 610 ₹400 +120 bonus, 1240 ₹800 +260 bonus HOT, 2530 ₹1600 +550 bonus, and 5060 ₹3200 +1200 bonus. Original prices are shown struck through.",
+          "x": 1,
+          "y": 15,
+          "w": 10,
+          "h": 4,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-6fc71d82",
+          "type": "section",
+          "label": "Order Summary",
+          "hint": "ORDER SUMMARY card showing an empty dashed state with shopping cart icon, No pack selected yet, and prompt to pick a diamond pack; payment method chips UPI, Card, Wallet, Net Banking; yellow SELECT A PACK checkout button.",
+          "x": 1,
+          "y": 25,
+          "w": 10,
+          "h": 5,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-02365ae1",
+          "type": "section",
+          "label": "Trust Features Heading",
+          "hint": "WHY PLAYERS TRUST US heading with shield icon.",
+          "x": 1,
+          "y": 33,
+          "w": 10,
+          "h": 1,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-65780367",
+          "type": "list",
+          "label": "Trust Features",
+          "hint": "Four stacked trust rows with icons and green checkmarks: Instant Delivery — Diamonds credited in under 60 seconds; 100% Secure Payments — Encrypted checkout, no password needed; 24/7 Live Support — Real humans, always online for you; Official Reseller — Authorized top-up partner since 2019.",
+          "x": 1,
+          "y": 35,
+          "w": 10,
+          "h": 4,
+          "item_ref": null,
+          "type_source": "palette"
+        },
+        {
+          "id": "blk-301495c5",
+          "type": "footer",
+          "label": "Trust Footer",
+          "hint": "Centered muted text: Trusted by 2M+ players · Official top-up partner.",
+          "x": 1,
+          "y": 39,
+          "w": 10,
+          "h": 1,
+          "item_ref": null,
+          "type_source": "palette"
+        }
+      ],
+      "deleted_ids": []
+    }
+  ],
+  "attached_to_plan": false
+}
